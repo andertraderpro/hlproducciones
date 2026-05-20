@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Panel Admin | HL PRODUCCIONES</title>
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="theme-color" content="#050505" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body class="admin-body">
+    <div class="noise" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">HL</span>
+        <span><strong>HL PRODUCCIONES</strong><small>Panel privado</small></span>
+      </a>
+      <nav class="nav admin-nav">
+        <a href="index.html">Web</a>
+        <a href="#reservasAdmin">Reservas</a>
+        <a href="#contenidoAdmin">Contenido</a>
+      </nav>
+    </header>
+
+    <main class="admin-main">
+      <section class="container admin-hero">
+        <p class="eyebrow">Panel privado</p>
+        <h1>Dashboard HL</h1>
+        <p>Gestion de reservas, calendario interno, servicios, multimedia, clientes y metricas comerciales.</p>
+      </section>
+
+      <section class="container admin-cards">
+        <article class="glass"><span>Reservas activas</span><strong id="metricBookings">0</strong></article>
+        <article class="glass"><span>Leads nuevos</span><strong id="metricLeads">0</strong></article>
+        <article class="glass"><span>Fechas aprobadas</span><strong>11</strong></article>
+        <article class="glass"><span>Assets Cloudinary</span><strong>126</strong></article>
+      </section>
+
+      <section class="container admin-grid" id="reservasAdmin">
+        <div class="glass admin-panel">
+          <div class="admin-panel-head">
+            <h2>Solicitudes recientes</h2>
+            <button class="button ghost compact" type="button" id="refreshBookings">Actualizar</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Cliente</th>
+                  <th>Servicio</th>
+                  <th>Fecha</th>
+                  <th>Ciudad</th>
+                  <th>Estado</th>
+                </tr>
+              </thead>
+              <tbody id="bookingsTable"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <aside class="admin-side">
+          <div class="glass admin-panel">
+            <h2>Calendario interno</h2>
+            <div class="calendar-mini" id="calendarMini"></div>
+          </div>
+          <div class="glass admin-panel" id="contenidoAdmin">
+            <h2>Gestion rapida</h2>
+            <p>Servicios, tematicas y galeria viven en <code>assets/js/main.js</code> para editar rapido.</p>
+            <p>Las reservas se guardan en <code>data/bookings.json</code> cuando corre el servidor Node.</p>
+            <p>Para produccion real, conecta Supabase con el esquema incluido.</p>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
